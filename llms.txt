@@ -16,12 +16,14 @@
 - [가게 블로그 운영](https://findierlab.com/for-business/#blog): 메뉴·공간·주차·이용방법·고객 질문까지, 검색과 AI가 참고할 가게 정보를 꾸준히 기록
 - [지역 크리에이터](https://findierlab.com/creator/): 부산·경남 지역 크리에이터가 실제 방문·경험하고 기록, 사장님 전용 비공개 경험노트 제공
 - [교육·컨설팅](https://findierlab.com/education/): 소상공인 AI 마케팅 교육·실습형 워크숍·1:1 컨설팅
+- [1:1 코칭](https://findierlab.com/coaching/): 소상공인·자영업자·직장인·프리랜서를 위한 1:1 맞춤형 실무 코칭 (영상 편집·AI 실무·SNS 마케팅·소상공인 마케팅), 기초 시간당 50,000원부터·전문 100,000원부터, 부가세 별도
 
 ## 주요 페이지
 - [홈](https://findierlab.com/)
 - [사업자](https://findierlab.com/for-business/)
 - [크리에이터](https://findierlab.com/creator/)
 - [교육·컨설팅](https://findierlab.com/education/)
+- [1:1 코칭](https://findierlab.com/coaching/)
 - [회사소개](https://findierlab.com/about/)
 - [사례](https://findierlab.com/cases/)
 - [문의](https://findierlab.com/contact/)
